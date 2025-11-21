@@ -1,0 +1,12 @@
+{
+    "stop_loss": 106361.0,
+    "signal": "buy_to_enter",
+    "leverage": 20,
+    "risk_usd": 997.0,
+    "profit_target": 111000.0,
+    "quantity": 0.62,
+    "invalidation_condition": "4H RSI breaks back below 40, signaling momentum failure",
+    "justification": "BTC breaking above consolidation zone with strong momentum. RSI at 62.5 shows room to run, MACD positive at 116.5, price well above EMA20. 4H timeframe showing recovery from oversold (RSI 45.4). Targeting retest of $110k-111k zone. Stop below $106,361 protects against false breakout.",
+    "confidence": 0.72,
+    "coin": "BTC"
+}
