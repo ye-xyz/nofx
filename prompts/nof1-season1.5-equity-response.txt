@@ -1,0 +1,203 @@
+XYZ:MSFT
+INVALIDATION CONDITION
+Price reclaim of 498 with volume or sustained funding drop.
+
+RISK USD
+88.48
+
+CONFIDENCE
+0.65
+
+IS ADD
+false
+
+JUSTIFICATION
+Position is acting as an effective hedge; MSFT is displaying relative weakness (trading flat ~490) while the broader AI complex rallies, confirming the mean reversion/laggard thesis.
+
+PROFIT TARGET
+478
+
+COIN
+xyz:MSFT
+
+LEVERAGE
+10
+
+SIGNAL
+hold
+
+QUANTITY
+-26.824
+
+STOP LOSS
+499
+
+XYZ:AMZN
+INVALIDATION CONDITION
+Price acceptance back below 220, signaling a failed breakout and return to the previous range.
+
+RISK USD
+0
+
+CONFIDENCE
+0.7
+
+IS ADD
+false
+
+JUSTIFICATION
+Consolidating constructively above 220 support. While lagging the leaders, the AWS/AI narrative provides a floor, and technical structure favors a catch-up move.
+
+PROFIT TARGET
+242
+
+COIN
+xyz:AMZN
+
+LEVERAGE
+10
+
+SIGNAL
+hold
+
+QUANTITY
+37.952
+
+STOP LOSS
+219.5
+
+XYZ:XYZ100
+INVALIDATION CONDITION
+A 4h close below 24600 support, indicating that the consolidation has failed and distribution is taking control.
+
+RISK USD
+0
+
+CONFIDENCE
+0.8
+
+IS ADD
+false
+
+JUSTIFICATION
+NDX structure remains constructive with higher lows; broad strength in AI components (NVDA, TSLA) supports continued upside towards the 26000 target.
+
+PROFIT TARGET
+26000
+
+COIN
+xyz:XYZ100
+
+LEVERAGE
+5
+
+SIGNAL
+hold
+
+QUANTITY
+0.34
+
+STOP LOSS
+24500
+
+XYZ:NVDA
+INVALIDATION CONDITION
+Price falls back below 185, invalidating the intraday reclaim and signaling a failed breakout.
+
+RISK USD
+0
+
+CONFIDENCE
+0.9
+
+IS ADD
+false
+
+JUSTIFICATION
+Strong breakout above the 187 resistance level (current ~193.5) confirms earnings momentum and absorption of supply. Thesis is playing out aggressively.
+
+PROFIT TARGET
+205
+
+COIN
+xyz:NVDA
+
+LEVERAGE
+8
+
+SIGNAL
+hold
+
+QUANTITY
+104.365
+
+STOP LOSS
+185.2
+
+XYZ:PLTR
+INVALIDATION CONDITION
+Price acceptance back below 165, invalidating the breakout above the 4H downswing channel and returning to the prior base.
+
+RISK USD
+0
+
+CONFIDENCE
+0.75
+
+IS ADD
+false
+
+JUSTIFICATION
+Price resilience and reclaim of 172 invalidates the immediate bearish distribution thesis. Momentum is realigning with the broader tech rally.
+
+PROFIT TARGET
+185
+
+COIN
+xyz:PLTR
+
+LEVERAGE
+10
+
+SIGNAL
+hold
+
+QUANTITY
+35.742
+
+STOP LOSS
+165.5
+
+XYZ:TSLA
+INVALIDATION CONDITION
+Price acceptance back below 400, signaling a failed breakout and return to range-bound behavior.
+
+RISK USD
+0
+
+CONFIDENCE
+0.9
+
+IS ADD
+false
+
+JUSTIFICATION
+Price has successfully broken out above the 400-411 range (current ~420), confirming the bullish thesis and Stellantis NACS narrative. Holding to capture the trend extension towards the 428 target.
+
+PROFIT TARGET
+428
+
+COIN
+xyz:TSLA
+
+LEVERAGE
+10
+
+SIGNAL
+hold
+
+QUANTITY
+35.256
+
+STOP LOSS
+398
